@@ -1,0 +1,12 @@
+# BEACON COMPUTING INITIATIVE | CJB-DEV-2026-12 | BCI-DEMETER-FUNCTIONAL-002 | AUTH-01
+5102a43fb1ca4db2ccce1883f9a69e18e1cc35885bdf140c947bbd7d44c7fa80  packages/BCI-DEMETER-BATCH-14/foundation/__init__.py
+d0676fefffa6830a92992bf77c8ad3ba22033177fe4dbefa9b915fe527a02f7b  packages/BCI-DEMETER-BATCH-14/foundation/model.py
+c991d32737e1ed4d97eeb482270053a0029a8c86d4f1ec92aa530f24180f72e9  packages/BCI-DEMETER-BATCH-14/batch_model.py
+214255fb40fbbcf472102dddba3fcef742d6410238258f17b9d7bb0edffd3577  packages/BCI-DEMETER-BATCH-14/batch3_model.py
+3b8fedd91c8c447073e3ebd97d3ec6f6f4f7b16e7b99fc45f2e8def3bf76ac7f  packages/BCI-DEMETER-BATCH-14/batch5_model.py
+b77b874460fbe45305b07f5b6d21d54297c529f10f98f758634c6edfede5c0f7  packages/BCI-DEMETER-BATCH-14/semantic.py
+fb3e3450e3e7ad518129069d2d1aab2eb727b3d47eb15009ee889e834c0b01d0  packages/BCI-DEMETER-BATCH-14/memory_arm.py
+09a289e4cb71293d1dade6233e6046dac5aede60be3e7d08deeb3ca0cdcafd18  packages/BCI-DEMETER-BATCH-14/requirements.txt
+fe5edebcd34d29eb56fa99bb3757f1699544b69cea930825dbf4dba66e2e29d4  packages/BCI-DEMETER-BATCH-15/relational.py
+1cad59a5eec42d797b8f5b1c41b5f32663a8ce65041bcaa59eea0e23110e633a  packages/BCI-DEMETER-BATCH-16/contextual.py
+ded15bfa0e397b9880a62add41d637151e6fcf77f313154893fe57fd23d258d3  packages/BCI-DEMETER-BATCH-17/scheduler.py
