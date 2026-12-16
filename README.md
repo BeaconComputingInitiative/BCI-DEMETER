@@ -14,6 +14,10 @@ DEMETER is BCI's native neural intelligence research engine, developed to invest
 ## Origin: from ORBIT11 to DEMETER
 ORBIT11 is the foundational research program through which BCI investigated model construction, computational intelligence, modular reasoning, learning and qualification. Its earlier Septaneural Agentic Architecture was subsequently superseded by Unified Modular Intelligence. DEMETER represents a distinct native model development effort informed by that research, not a rename of ORBIT11. The published F01 foundation explicitly identifies itself as independently initialized, with no inherited weights. No direct transfer of ORBIT11 source or checkpoints is asserted. See [Research transition](docs/ORBIT11-TO-DEMETER.md) for dated provenance.
 
+## What we retained from ORBIT11
+
+ORBIT11 established valuable engineering principles: native model construction, modular cognitive responsibilities, explicit uncertainty, evidence-conditioned inference, separation of reasoning from expression, persistent knowledge and feedback, and independent qualification. DEMETER implements selected principles through its independently initialized F01 foundation, learned clause-level Repair/R04/R08 models and Memory R01 subsystem. The [research achievement and implementation matrix](docs/ORBIT11-TO-DEMETER.md#what-orbit11-got-right-and-how-demeter-applies-it) explains each correspondence, its evidence and its remaining limits. Research inheritance is not the same as weight or source-code inheritance.
+
 ## Published architecture
 | Component | Observed implementation |
 | --- | --- |
