@@ -25,6 +25,34 @@ This chronology records public GitHub evidence and the current architectural dis
 ## Technical transition
 ORBIT11 investigated system-level modular intelligence and qualification. DEMETER's published F01 implementation narrows the experimental question to learned state, relation and conclusion prediction from typed inputs, with a separate restricted expression pathway. Clause-level Repair introduces learned role representations and evidence matching; R04 adds alignment and role coverage; R08 introduces learned sufficiency and aggregation. Memory R01 establishes a separate persistent record and recall subsystem. These are observed implementation relationships, not independently verified chronological training runs.
 
+## What ORBIT11 got right and how DEMETER applies it
+
+The successful research decisions below are retained as engineering principles and mapped to concrete DEMETER implementations. A design correspondence is not proof of copied source or transferred weights.
+
+| ORBIT11 achievement or lesson | How DEMETER implements the principle | Qualification boundary |
+| --- | --- | --- |
+| Native model construction and strict checkpoint identity; December 11 record reports recovery of a 1,223,587-parameter prototype | F01 defines its own PyTorch architecture, byte vocabulary, embeddings, attention, relation encoder and decoder; independently initializes parameters | Native architecture observed; ORBIT11 checkpoint inheritance not claimed |
+| Unified model with differentiated cognitive responsibilities rather than a fixed seven-network topology | F01 shares encoded representations across state, relation and conclusion heads; Repair variants compose role recognition, alignment, matching and aggregation | Concrete composition observed; full dynamic ability routing not established |
+| Explicit uncertainty and evidence-grounded inference | F01 defines False, True and Unknown as distinct outputs; clause supervision includes unknown state and evidence relevance | Three-class implementation observed; robust open-world reasoning and calibration require tests |
+| Formal computational reasoning | F01 encodes AND, OR, NOT, IMPLIES, IFF and XOR as typed operator tokens and learns relation and conclusion predictions | Operator support in the interface is verified; mathematical generalization is not established |
+| Separation of reasoning from linguistic expression | F01 decoder receives a learned projection of the conclusion distribution rather than ground-truth labels or unrestricted evidence; causal masking constrains decoding | Restricted expression pathway observed; qualified conversation not established |
+| Evidence relevance and composable interpretation | Repair uses byte embeddings, character convolution, bidirectional GRU and learned role/match heads; R04 adds role-restricted equality and alignment; R08 learns clause sufficiency and aggregation | Source-level implementation observed; paraphrase, contradiction and multi-clause generalization remain qualification targets |
+| Knowledge, memory and feedback as distinct state responsibilities | Memory R01 uses persistent SQLite records, alias resolution, full-text retrieval, feedback weights, correction history and explicit conflict handling | Storage and retrieval mechanisms observed; neural consolidation and retention not proven by storage |
+| Integrity, provenance and deterministic gates before execution | Memory R01 checks record SHA-256, private file ownership and permissions, validates inputs and refuses credential-like records; public AUTH-01 source manifest establishes a separate integrity artifact | Specific controls observed; no claim of comprehensive security, signed provenance or integrated GOV runtime |
+| Reproducible, independently scoped qualification rather than treating a passing fixture as production readiness | F01 rejects malformed typed queries; clause encoders enforce fixed dimensions and padding boundaries; individual repair variants remain separately identifiable | Validation mechanisms observed; new end-to-end test results are not claimed |
+
+### What was deliberately improved
+
+ORBIT11's research helped establish the importance of distinguishing representational, computational, interpretive, predictive and adaptive abilities. DEMETER turns selected principles into smaller, inspectable neural and memory experiments rather than requiring the old Septaneural topology. Its explicit state vocabulary and restricted decoder make it possible to evaluate inference independently from fluent output. Clause-level models then address a different problem: identifying relevant evidence and learning whether it is sufficient for a conclusion. Persistent memory adds a controlled knowledge pathway without pretending that database writes constitute neural learning.
+
+### Evidence and remaining limits
+
+The ORBIT11 December 11 qualification record and December 13 architecture README support the research-side characterization; DEMETER FUNCTIONAL-002 supports the implementation-side mapping. The original ORBIT11 native prototype's checkpoint recovery is a success in reproducibility, not evidence of qualified conversation. The current DEMETER source likewise does not establish general intelligence, retained learning, or successful production deployment. Preserve the distinction between verified implementation, experimentally qualified behavior and intended architecture.
+
+- [ORBIT11 architecture](https://github.com/BeaconComputingInitiative/BCI-Orbit11/blob/main/README.md)
+- [ORBIT11 December 11 engineering record](https://github.com/BeaconComputingInitiative/BCI-Orbit11/blob/main/docs/devlogs/ORBIT11-DevLog-2026-12-11.md)
+- [DEMETER reviewed implementation](https://github.com/BeaconComputingInitiative/BCI-DEMETER/commit/bb1f446832b81ec8cd6926345d8245bceb7ca345)
+
 ## Lineage boundaries
 | Claim | Status |
 | --- | --- |
