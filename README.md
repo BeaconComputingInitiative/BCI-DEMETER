@@ -3,13 +3,14 @@
 **BEACON COMPUTING INITIATIVE**  
 **Developer:** Chance Joaquin Boone  
 **Developer Seal:** CJB-DEV-2026-12  
-**Campaign:** BCI-DEMETER-DOC-001  
-**Documentation date:** 2026-12-15
+**Project:** P0018 — DEMETER  
+**Campaign:** BCI-DEMETER-GITHUB-002  
+**Documentation date:** 2026-12-17
 
 **Release status:** Research / production qualification not established.
 
 ## Overview
-DEMETER is BCI's native neural intelligence research engine, developed to investigate evidence-conditioned reasoning, explicit uncertainty, semantic relationships, persistent knowledge and controlled learning. It is the intended intelligence layer behind CHRONOS, the human-facing interaction interface, both on Ubuntu and within CITADEL, BCI's enterprise platform. These integration targets are architectural direction, not a claim of completed deployment.
+DEMETER is BCI's native neural intelligence research engine, developed to investigate evidence-conditioned reasoning, explicit uncertainty, semantic relationships, persistent knowledge and controlled learning. It is the intended intelligence layer behind IRIS (the successor presentation identity to CHRONOS), the human-facing interaction interface, both on Ubuntu and within CITADEL, BCI's enterprise platform. These integration targets are architectural direction, not a claim of completed deployment.
 
 ## Origin: from ORBIT11 to DEMETER
 ORBIT11 is the foundational research program through which BCI investigated model construction, computational intelligence, modular reasoning, learning and qualification. Its earlier Septaneural Agentic Architecture was subsequently superseded by Unified Modular Intelligence. DEMETER represents a distinct native model development effort informed by that research, not a rename of ORBIT11. The published F01 foundation explicitly identifies itself as independently initialized, with no inherited weights. No direct transfer of ORBIT11 source or checkpoints is asserted. See [Research transition](docs/ORBIT11-TO-DEMETER.md) for dated provenance.
@@ -44,8 +45,12 @@ Memory R01 implements persistent records and retrieval with integrity checks, du
 ## Product boundaries
 - ORBIT11: foundational research and historical experimental architecture.
 - DEMETER: native intelligence engine.
-- CHRONOS: visual and interaction layer.
+- IRIS: visual and interaction layer; historical CHRONOS presentation work is preserved.
 - CITADEL: enterprise platform and deployment environment.
+- TITAN: proposed distributed computing infrastructure; integration direction, not a qualified dependency.
+
+## Current development direction
+The local development record describes a ten-module Unified Cognition Module, runtime candidate 01.5.1, self-filesystem development and integrity-gated IRIS synchronization on startup and after training. These are reported development milestones or requirements, not verified contents of this public repository. See [architecture](docs/ARCHITECTURE.md), [qualification](docs/QUALIFICATION.md), [development log](docs/devlogs/DEMETER-DevLog-2026-12-17.md) and [changelog](CHANGELOG.md).
 
 ## Qualification and reproducibility
 The public repository contains a reviewed source subset, not an assertion that a complete runnable distribution, trained checkpoint, corpus, or installation package is available. Production promotion occurs if and only if the applicable documented acceptance gates pass, including held-out semantic evaluation, uncertainty and contradiction handling, retention, reproducibility, integrity, and authorized integration. No new test execution or production approval is claimed by this documentation update.
@@ -55,7 +60,7 @@ The public repository contains a reviewed source subset, not an assertion that a
 - [Source integrity manifest commit](https://github.com/BeaconComputingInitiative/BCI-DEMETER/commit/f7f06840273f577fc5239df3e8dfb72d5c30a62f)
 - [ORBIT11 research repository](https://github.com/BeaconComputingInitiative/BCI-Orbit11)
 - [Development history](docs/ORBIT11-TO-DEMETER.md)
-- Documentation integrity: Git blob and commit identifiers; verify exact document bytes with SHA-256 as described in the transition document.
+- Documentation integrity: [separate SHA-256 manifest](docs/SHA256SUMS); verify exact checked-out bytes with `sha256sum -c docs/SHA256SUMS` from the repository root. The original source manifest is preserved.
 
 ## Attribution
 Beacon Computing Initiative — developer attribution: Chance Joaquin Boone. Source availability does not by itself grant a license; refer to applicable repository licensing terms.
