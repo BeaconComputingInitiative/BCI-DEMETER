@@ -4,7 +4,10 @@
 **Developer:** Chance Joaquin Boone  
 **Developer Seal:** CJB-DEV-2026-12  
 **Campaign:** BCI-DEMETER-DOC-001  
-**Documentation date:** 2026-12-15
+**Original documentation date:** 2026-12-15  
+**Reconciliation date:** 2026-12-17  
+**Project:** P0018 — DEMETER  
+**Update campaign:** BCI-DEMETER-GITHUB-002
 
 ## Scope
 This chronology records public GitHub evidence and the current architectural distinction. Dates below are publication dates (UTC), not necessarily experiment execution dates. Research influence, code ancestry and checkpoint ancestry are separate claims.
@@ -60,10 +63,14 @@ The ORBIT11 December 11 qualification record and December 13 architecture README
 | DEMETER F01 independent initialization | Explicit source statement and initialization implementation |
 | Direct ORBIT11 weight or source migration | Not established |
 | DEMETER general language generation, continual learning, production readiness | Not established by public source subset |
-| CHRONOS as presentation interface and CITADEL as enterprise platform | Intended integration architecture |
+| Historical CHRONOS presentation work; IRIS as current presentation identity; CITADEL as enterprise platform | Intended integration architecture |
+| TITAN as proposed distributed infrastructure | Architectural direction; not verified runtime dependency |
+
+## December 17 reconciliation
+GitHub reports ORBIT11 archived and DEMETER active. IRIS is the current presentation identity, preserving historical CHRONOS visual and voice work. DEMETER remains the intelligence engine, CITADEL the enterprise environment, and TITAN a proposed distributed resource fabric. These decisions do not establish a source transfer, runtime deployment or new qualification. See [architecture](ARCHITECTURE.md) and the [dated development log](devlogs/DEMETER-DevLog-2026-12-17.md).
 
 ## Outstanding evidence
 A complete developer log requires original dated local run reports, checkpoint manifests, dataset provenance, experiment configuration, failures, repairs, held-out metrics and release decisions. Do not fill gaps with invented dates or metrics. Preserve historical artifacts and record each new qualification independently.
 
 ## Integrity
-Compute SHA-256 from exact checked-out document bytes using `sha256sum README.md docs/ORBIT11-TO-DEMETER.md`. A checksum manifest must be generated from those exact bytes; no self-referential digest is claimed here. Git commit links identify the referenced historical evidence.
+Verify the separate documentation manifest from the repository root using `sha256sum -c docs/SHA256SUMS`. The manifest is generated from exact document bytes and excludes itself. Git commit links identify the referenced historical evidence.
