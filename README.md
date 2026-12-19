@@ -9,6 +9,10 @@
 
 **Release status:** Research / production qualification not established.
 
+**Official website:** [Explore DEMETER & IRIS](https://beaconcomputinginitiative.com/demeter/) · [Beacon Computing Initiative](https://beaconcomputinginitiative.com/) · [Research collaboration](https://beaconcomputinginitiative.com/#connect)
+
+**Related workspace:** [CITADEL](https://beaconcomputinginitiative.com/citadel.html). The presentation is a research overview, not a claim of production readiness.
+
 ## Overview
 DEMETER is BCI's native neural intelligence research engine, developed to investigate evidence-conditioned reasoning, explicit uncertainty, semantic relationships, persistent knowledge and controlled learning. It is the intended intelligence layer behind IRIS (the successor presentation identity to CHRONOS), the human-facing interaction interface, both on Ubuntu and within CITADEL, BCI's enterprise platform. These integration targets are architectural direction, not a claim of completed deployment.
 
